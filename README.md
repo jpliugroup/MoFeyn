@@ -162,7 +162,7 @@ Min Li, Xin Lu, Lei Qiao, Yuanfan Yang, Chuyue Shangguan, Zhongqing Guo and Jian
 
 ## 🙏 Acknowledgements
 
-We thank Shihao Zhang and Haiyang Ma for their contributions to the early development of MoFeyn. Jianpeng Liu thanks Prof. Xi Dai for early collaborations and discussions on Hartree–Fock studies of magic-angle twisted bilayer graphene.
+We thank Shihao Zhang and Haiyang Ma for their contributions to the early development of MoFeyn. Jianpeng Liu especially thanks Prof. Xi Dai for early collaborations and inspiring discussions on the Hartree-Fock studies of magic angle twisted bilayer graphene.
 
 We acknowledge support from the National Natural Science Foundation of China (NSFC) and the Ministry of Science and Technology of the People’s Republic of China (MOST). ShanghaiTech University’s HPC Platform, including its DigiMat HPC cluster, and the Liaoning Academy of Materials (LAM) provided computing resources for development and testing.
 
