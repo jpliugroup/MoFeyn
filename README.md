@@ -8,6 +8,10 @@
 <h1 align="center">MoFeyn</h1>
 
 <p align="center">
+  <a href="https://jpliugroup.github.io/MoFeyn_website/"><strong>Official website ↗</strong></a>
+</p>
+
+<p align="center">
   <strong>Many-body calculations for moiré systems and artificial superlattices</strong><br>
   Hartree–Fock · GW · Random phase approximation · Bethe–Salpeter equation
 </p>
@@ -117,21 +121,44 @@ Min Li, Xin Lu, Lei Qiao, Yuanfan Yang, Chuyue Shangguan, Zhongqing Guo and Jian
 
 ## 📚 References to cite
 
-### Hartree–Fock
+[Download BibTeX on the official website ↗](https://jpliugroup.github.io/MoFeyn_website/#cite)
 
-- Shihao Zhang, Xi Dai and Jianpeng Liu. [Spin-Polarized Nematic Order, Quantum Valley Hall States, and Field-Tunable Topological Transitions in Twisted Multilayer Graphene Systems](https://doi.org/10.1103/PhysRevLett.128.026403). *Physical Review Letters* **128**, 026403 (2022).
-
-### HF and GW–RPA
-
-- Xin Lu, Yuanfan Yang, Zhongqing Guo and Jianpeng Liu. [General many-body perturbation framework for moiré systems](https://doi.org/10.1103/rsqj-blv4). *Physical Review B* **114**, L111108 (2026).
-
-### GW–RPA
-
-- Zhongqing Guo and Jianpeng Liu. [Correlation stabilized anomalous Hall crystal in bilayer graphene](https://doi.org/10.1038/s41467-025-66179-9). *Nature Communications* **16**, 11289 (2025).
-
-### Review
-
-- Xin Lu, Bo Xie and Jianpeng Liu. [A numerical perspective on moiré superlattices: From single-particle properties to many-body physics](https://doi.org/10.1063/5.0304071). *APL Computational Physics* **2**, 011501 (2026).
+<table>
+  <tr>
+    <th align="left" valign="top">HF</th>
+    <td width="44%" valign="top">
+      <strong><a href="https://jpliugroup.github.io/MoFeyn_website/#papers/2101.04711">Spin-Polarized Nematic Order, Quantum Valley Hall States, and Field-Tunable Topological Transitions in Twisted Multilayer Graphene Systems</a></strong><br>
+      Shihao Zhang, Xi Dai, Jianpeng Liu<br>
+      <a href="https://doi.org/10.1103/PhysRevLett.128.026403">Physical Review Letters 128, 026403 (2022) ↗</a>
+    </td>
+    <td width="44%" valign="top">
+      <strong><a href="https://jpliugroup.github.io/MoFeyn_website/#papers/2509.19764">General many-body perturbation framework for moiré systems</a></strong><br>
+      Xin Lu, Yuanfan Yang, Zhongqing Guo, Jianpeng Liu<br>
+      <a href="https://doi.org/10.1103/rsqj-blv4">Physical Review B 114, L111108 (2026) ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <th align="left" valign="top">GW–RPA</th>
+    <td width="44%" valign="top">
+      <strong><a href="https://jpliugroup.github.io/MoFeyn_website/#papers/2409.14658">Correlation stabilized anomalous Hall crystal in bilayer graphene</a></strong><br>
+      Zhongqing Guo, Jianpeng Liu<br>
+      <a href="https://doi.org/10.1038/s41467-025-66179-9">Nature Communications 16, 11289 (2025) ↗</a>
+    </td>
+    <td width="44%" valign="top">
+      <strong><a href="https://jpliugroup.github.io/MoFeyn_website/#papers/2509.19764">General many-body perturbation framework for moiré systems</a></strong><br>
+      Xin Lu, Yuanfan Yang, Zhongqing Guo, Jianpeng Liu<br>
+      <a href="https://doi.org/10.1103/rsqj-blv4">Physical Review B 114, L111108 (2026) ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <th align="left" valign="top">Review</th>
+    <td colspan="2" valign="top">
+      <strong><a href="https://jpliugroup.github.io/MoFeyn_website/#papers/2512.07115">A numerical perspective on moiré superlattices: From single-particle properties to many-body physics</a></strong><br>
+      Xin Lu, Bo Xie, Jianpeng Liu<br>
+      <a href="https://doi.org/10.1063/5.0304071">APL Computational Physics 2, 011501 (2026) ↗</a>
+    </td>
+  </tr>
+</table>
 
 ## 🙏 Acknowledgements
 
