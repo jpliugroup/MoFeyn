@@ -16,9 +16,13 @@
   Hartree–Fock · GW · Random phase approximation · Bethe–Salpeter equation
 </p>
 
-**MoFeyn** (moiré + Feynman diagrams) is a Python and MPI toolkit for studying correlated electrons in continuum models. It connects self-consistent ground states to quasiparticle (QP) spectra, correlation energies and neutral excitations.
-
 ## 📌 Project overview
+
+MoFeyn is a computational toolkit based on quantum many-body theory for studying correlated electrons in moiré systems and other artificial superlattices.
+
+It integrates Hartree–Fock (HF), GW, the random phase approximation (RPA), and the Bethe–Salpeter equation (BSE) in a unified framework. Researchers can systematically calculate correlated ground states, quasiparticle (QP) spectra, and collective excitations to predict and design new quantum phases in superlattices and heterostructures.
+
+### Models and workflow
 
 MoFeyn constructs the single-particle Hamiltonian H₀ for rhombohedral multilayer graphene on hexagonal boron nitride (RMG/hBN), twisted bilayer graphene (TBG) and twisted M + N graphene stacks. It also accepts an external Hamiltonian in the supported plane-wave basis.
 
@@ -162,9 +166,11 @@ Min Li, Xin Lu, Lei Qiao, Yuanfan Yang, Chuyue Shangguan, Zhongqing Guo and Jian
 
 ## 🙏 Acknowledgements
 
-We thank Shihao Zhang and Haiyang Ma for their contributions to the early development of MoFeyn. Jianpeng Liu especially thanks Prof. Xi Dai for early collaborations and inspiring discussions on the Hartree-Fock studies of magic angle twisted bilayer graphene.
+We thank Shihao Zhang and Haiyang Ma for their contributions to the early development of the MoFeyn code. Jianpeng Liu especially thanks Prof. Xi Dai for early collaborations and inspiring discussions on the Hartree-Fock studies of magic angle twisted bilayer graphene.
 
-We acknowledge support from the National Natural Science Foundation of China (NSFC) and the Ministry of Science and Technology of the People’s Republic of China (MOST). ShanghaiTech University’s HPC Platform, including its DigiMat HPC cluster, and the Liaoning Academy of Materials (LAM) provided computing resources for development and testing.
+We acknowledge funding from the National Natural Science Foundation of China (NSFC) and the Ministry of Science and Technology of the People’s Republic of China (MOST).
+
+This project is supported by the HPC Platform of ShanghaiTech University. We thank the Digital Materials High Performance Computing cluster (DigiMat HPC) within that platform for supporting MoFeyn development and testing. We also thank the Liaoning Academy of Materials (LAM) for providing access to the LAM computing cluster for development and testing.
 
 ## 🤝 Contact
 
